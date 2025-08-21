@@ -1,0 +1,99 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+    
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "CarEngineRunner",
+            "request": "launch",
+            "mainClass": "CarEngineRunner",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "CompanyRunner1",
+            "request": "launch",
+            "mainClass": "CompanyRunner1",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "CountryRunner",
+            "request": "launch",
+            "mainClass": "CountryRunner",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "EvenPattern",
+            "request": "launch",
+            "mainClass": "EvenPattern",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "MissingNumber",
+            "request": "launch",
+            "mainClass": "MissingNumber",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "OddPattern",
+            "request": "launch",
+            "mainClass": "OddPattern",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "ReversePattern",
+            "request": "launch",
+            "mainClass": "ReversePattern",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "SimplePattern",
+            "request": "launch",
+            "mainClass": "SimplePattern",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "Switch",
+            "request": "launch",
+            "mainClass": "Switch",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "SwitchExample",
+            "request": "launch",
+            "mainClass": "SwitchExample",
+            "projectName": "core-java_82b89cb3"
+        },
+        {
+            "type": "java",
+            "name": "TablesArray",
+            "request": "launch",
+            "mainClass": "TablesArray",
+            "projectName": "core-java_82b89cb3"
+        }
+    ]
+}
